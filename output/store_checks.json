@@ -72516,9 +72516,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784088853338|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】イッピツアヤル .. 横山左 集英社 B6判 2026/12/04",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044147",
     "store_name": "COMIC ZIN"
   },
   "9784088944401|comiczin": {
@@ -72798,9 +72798,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784049722383|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】しのぶれど SHINO.. 村田真哉/マツセダイチ KADOKAWA B6判 2026/12/14",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044241",
     "store_name": "COMIC ZIN"
   },
   "9784049723366|comiczin": {
@@ -75196,5 +75196,17 @@
     "detail": "特典:モノクロカード",
     "url": "https://comirano.info/%e5%9c%b0%e7%90%83%e6%9c%80%e5%be%8c%e3%81%ae%e6%97%a5%e3%81%ae%e3%81%94%e3%81%af%e3%82%93%ef%bc%881%ef%bc%89/",
     "store_name": "こみらの！"
+  },
+  "9784074651306|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784074651306",
+    "store_name": "とらのあな"
+  },
+  "9784074651306|comiczin": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://shop.comiczin.jp/products/list.php",
+    "store_name": "COMIC ZIN"
   }
 }
