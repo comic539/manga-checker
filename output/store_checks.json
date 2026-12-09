@@ -72583,7 +72583,7 @@
   },
   "9784065462720|comiczin": {
     "status": "特典あり",
-    "detail": "【予約】ヒトの心が読める.. ちくわ。 講談社 B6判 2026/12/09",
+    "detail": "ヒトの心が読める彼女の話.. ちくわ。 講談社 B6判 2026/12/09",
     "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044204",
     "store_name": "COMIC ZIN"
   },
@@ -73242,9 +73242,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784867209301|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】出会って3分で耳.. 三筋クエン酸 コアミックス B6判 2026/12/18",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044302",
     "store_name": "COMIC ZIN"
   },
   "9784867209578|comiczin": {
@@ -74586,9 +74586,9 @@
     "store_name": "とらのあな"
   },
   "9784800018557|toranoana": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784800018557",
+    "status": "特典あり",
+    "detail": "【特典】描き下ろしイラストカード(能ある地味姫は正体を隠す。 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012840651/",
     "store_name": "とらのあな"
   },
   "9784867209431|toranoana": {
@@ -75078,9 +75078,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784824019578|toranoana": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824019578",
+    "status": "特典あり",
+    "detail": "【特典】描き下ろし入り両面イラストカード(スパークル・アンコール)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012840346/",
     "store_name": "とらのあな"
   },
   "9784824019578|comiczin": {
@@ -75102,9 +75102,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784824019561|toranoana": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824019561",
+    "status": "特典あり",
+    "detail": "【特典】描き下ろし入り両面イラストカード(神様こっち向いて!)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012840345/",
     "store_name": "とらのあな"
   },
   "9784824019561|comiczin": {
@@ -76498,5 +76498,17 @@
     "detail": "特典一覧に該当タイトルはありません。",
     "url": "https://shop.comiczin.jp/products/list.php",
     "store_name": "COMIC ZIN"
+  },
+  "9784575425666|comirano": {
+    "status": "特典あり",
+    "detail": "特典:A6ペーパー",
+    "url": "https://comirano.info/%e5%81%bd%e4%b8%96%e7%95%8c%e8%bb%a2%e7%94%9f%ef%bc%881%ef%bc%89/",
+    "store_name": "こみらの！"
+  },
+  "9784800018557|comirano": {
+    "status": "特典あり",
+    "detail": "特典:A6ペーパー",
+    "url": "https://comirano.info/%e8%83%bd%e3%81%82%e3%82%8b%e5%9c%b0%e5%91%b3%e5%a7%ab%e3%81%af%e6%ad%a3%e4%bd%93%e3%82%92%e9%9a%a0%e3%81%99%e3%80%82%ef%bc%881%ef%bc%89/",
+    "store_name": "こみらの！"
   }
 }
