@@ -72666,9 +72666,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784098550357|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】コスモグラフ 第1巻 浅山わかび 小学館 新書判 2026/12/17",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044289",
     "store_name": "COMIC ZIN"
   },
   "9784098550470|comiczin": {
@@ -76564,5 +76564,17 @@
     "detail": "特典一覧に該当タイトルはありません。",
     "url": "https://shop.comiczin.jp/products/list.php",
     "store_name": "COMIC ZIN"
+  },
+  "9784088944593|kikuya": {
+    "status": "特典あり",
+    "detail": "公式特典ページで確認: 描き下ろし / イラストカード",
+    "url": "https://kikuyashoten.myshopify.com/products/%E9%83%BD%E5%B8%82%E4%BC%9D%E8%AA%AC%E8%A7%A3%E4%BD%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-another-record-1-%E3%82%AB%E3%83%A9%E3%83%BC%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E4%BB%98%E3%81%8D-1",
+    "store_name": "喜久屋書店"
+  },
+  "9784575425765|comirano": {
+    "status": "特典あり",
+    "detail": "特典:モノクロカード",
+    "url": "https://comirano.info/%e8%bf%bd%e6%94%be%e3%81%95%e3%82%8c%e3%81%9f%e3%80%90%e9%87%8d%e5%8a%9b%e4%bd%bf%e3%81%84%e3%80%91%e3%81%af%e4%b8%87%e6%9c%89%e5%bc%95%e5%8a%9b%e3%82%92%e6%94%af%e9%85%8d%e3%81%97%e3%80%81%e6%9c%80/",
+    "store_name": "こみらの！"
   }
 }
