@@ -72780,9 +72780,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784049723625|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】鍋に弾丸を受けな.. 青木潤太朗/隆原ヒロタ KADOKAWA A5判 2026/12/10",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044131",
     "store_name": "COMIC ZIN"
   },
   "9784045003394|comiczin": {
@@ -72859,7 +72859,7 @@
   },
   "9784046603081|comiczin": {
     "status": "特典あり",
-    "detail": "【予約】幼女な魔女と森の.. 雪/砂くじら KADOKAWA B6判 2026/12/23",
+    "detail": "幼女な魔女と森の熊さん .. 雪/砂くじら KADOKAWA B6判 2026/12/23",
     "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044347",
     "store_name": "COMIC ZIN"
   },
@@ -73356,9 +73356,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784825000933|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】退魔師転生 ~過.. 稲重永丸/小宮地千々 マイクロマガジン社 B6判 2026/12/24",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044373",
     "store_name": "COMIC ZIN"
   },
   "9784408642062|comiczin": {
@@ -74250,9 +74250,9 @@
     "store_name": "とらのあな"
   },
   "9784041180082|toranoana": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784041180082",
+    "status": "特典あり",
+    "detail": "【特典】応援店特典描き下ろし漫画シート(堕ちたら愛して 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012840357/",
     "store_name": "とらのあな"
   },
   "9784049723700|toranoana": {
@@ -74262,9 +74262,9 @@
     "store_name": "とらのあな"
   },
   "9784045003813|toranoana": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784045003813",
+    "status": "特典あり",
+    "detail": "【特典】描き下ろし入り両面イラストカード(私の魔法使い 虐げられた少女は美しき王弟殿下に見初められる 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012844508/",
     "store_name": "とらのあな"
   },
   "9784045003837|toranoana": {
@@ -75558,15 +75558,15 @@
     "store_name": "COMIC ZIN"
   },
   "9784049724318|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】最弱と呼ばれた剣.. ワタナベ タカシ/ケンノジ KADOKAWA B6判 2027/01/08",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044413",
     "store_name": "COMIC ZIN"
   },
   "9784049722567|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】義妹5人いる 第1巻 じゃこ/榛名丼/むにんしき KADOKAWA B6判 2027/01/08",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044417",
     "store_name": "COMIC ZIN"
   },
   "9784040766898|comiczin": {
@@ -75588,9 +75588,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784045004001|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】ススムとニコ 第1巻 ナキエイドー KADOKAWA B6判 2027/01/12",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044420",
     "store_name": "COMIC ZIN"
   },
   "9784045002649|comiczin": {
@@ -76618,5 +76618,1283 @@
     "detail": "特典一覧に該当タイトルはありません。",
     "url": "https://shop.comiczin.jp/products/list.php",
     "store_name": "COMIC ZIN"
+  },
+  "9784088853291|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088853291",
+    "store_name": "とらのあな"
+  },
+  "9784088853093|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088853093",
+    "store_name": "とらのあな"
+  },
+  "9784088853307|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088853307",
+    "store_name": "とらのあな"
+  },
+  "9784088853796|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088853796",
+    "store_name": "とらのあな"
+  },
+  "9784088853109|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088853109",
+    "store_name": "とらのあな"
+  },
+  "9784088853758|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088853758",
+    "store_name": "とらのあな"
+  },
+  "9784088944982|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088944982",
+    "store_name": "とらのあな"
+  },
+  "9784088944081|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088944081",
+    "store_name": "とらのあな"
+  },
+  "9784088945699|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088945699",
+    "store_name": "とらのあな"
+  },
+  "9784088678559|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088678559",
+    "store_name": "とらのあな"
+  },
+  "9784088433394|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088433394",
+    "store_name": "とらのあな"
+  },
+  "9784088433462|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088433462",
+    "store_name": "とらのあな"
+  },
+  "9784088678566|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784088678566",
+    "store_name": "とらのあな"
+  },
+  "9784065470381|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065470381",
+    "store_name": "とらのあな"
+  },
+  "9784065462782|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065462782",
+    "store_name": "とらのあな"
+  },
+  "9784065465301|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065465301",
+    "store_name": "とらのあな"
+  },
+  "9784065463949|toranoana": {
+    "status": "特典あり",
+    "detail": "【特典】描き下ろしイラストカード(ぎるてぃらいぶらり 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012849775/",
+    "store_name": "とらのあな"
+  },
+  "9784065462744|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065462744",
+    "store_name": "とらのあな"
+  },
+  "9784065468722|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065468722",
+    "store_name": "とらのあな"
+  },
+  "9784065462324|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065462324",
+    "store_name": "とらのあな"
+  },
+  "9784065465080|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065465080",
+    "store_name": "とらのあな"
+  },
+  "9784065464069|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464069",
+    "store_name": "とらのあな"
+  },
+  "9784065463901|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065463901",
+    "store_name": "とらのあな"
+  },
+  "9784065464021|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464021",
+    "store_name": "とらのあな"
+  },
+  "9784065464038|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464038",
+    "store_name": "とらのあな"
+  },
+  "9784065464052|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464052",
+    "store_name": "とらのあな"
+  },
+  "9784065464762|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464762",
+    "store_name": "とらのあな"
+  },
+  "9784065457269|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065457269",
+    "store_name": "とらのあな"
+  },
+  "9784065467190|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065467190",
+    "store_name": "とらのあな"
+  },
+  "9784065464243|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464243",
+    "store_name": "とらのあな"
+  },
+  "9784065468708|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065468708",
+    "store_name": "とらのあな"
+  },
+  "9784065464014|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464014",
+    "store_name": "とらのあな"
+  },
+  "9784065465400|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065465400",
+    "store_name": "とらのあな"
+  },
+  "9784065464472|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065464472",
+    "store_name": "とらのあな"
+  },
+  "9784065444924|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065444924",
+    "store_name": "とらのあな"
+  },
+  "9784065467510|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784065467510",
+    "store_name": "とらのあな"
+  },
+  "9784098737048|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098737048",
+    "store_name": "とらのあな"
+  },
+  "9784098550975|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098550975",
+    "store_name": "とらのあな"
+  },
+  "9784098551392|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098551392",
+    "store_name": "とらのあな"
+  },
+  "9784098550791|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098550791",
+    "store_name": "とらのあな"
+  },
+  "9784098551125|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098551125",
+    "store_name": "とらのあな"
+  },
+  "9784098550777|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098550777",
+    "store_name": "とらのあな"
+  },
+  "9784098550630|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098550630",
+    "store_name": "とらのあな"
+  },
+  "9784091582591|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784091582591",
+    "store_name": "とらのあな"
+  },
+  "9784098550760|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098550760",
+    "store_name": "とらのあな"
+  },
+  "9784098735709|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098735709",
+    "store_name": "とらのあな"
+  },
+  "9784098737147|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098737147",
+    "store_name": "とらのあな"
+  },
+  "9784091544247|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784091544247",
+    "store_name": "とらのあな"
+  },
+  "9784098642182|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098642182",
+    "store_name": "とらのあな"
+  },
+  "9784098641888|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098641888",
+    "store_name": "とらのあな"
+  },
+  "9784098641161|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098641161",
+    "store_name": "とらのあな"
+  },
+  "9784098642199|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784098642199",
+    "store_name": "とらのあな"
+  },
+  "9784046608499|toranoana": {
+    "status": "特典あり",
+    "detail": "【特典】描き下ろしイラストカード(そして、あなたは私を捨てる 死に戻り令嬢は竜の王子の執着を知らない 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012847016/",
+    "store_name": "とらのあな"
+  },
+  "9784041177662|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784041177662",
+    "store_name": "とらのあな"
+  },
+  "9784046607973|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046607973",
+    "store_name": "とらのあな"
+  },
+  "9784049723670|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049723670",
+    "store_name": "とらのあな"
+  },
+  "9784049723816|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049723816",
+    "store_name": "とらのあな"
+  },
+  "9784046820136|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046820136",
+    "store_name": "とらのあな"
+  },
+  "9784040767147|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784040767147",
+    "store_name": "とらのあな"
+  },
+  "9784049724301|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049724301",
+    "store_name": "とらのあな"
+  },
+  "9784041177853|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784041177853",
+    "store_name": "とらのあな"
+  },
+  "9784046610034|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046610034",
+    "store_name": "とらのあな"
+  },
+  "9784041167793|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784041167793",
+    "store_name": "とらのあな"
+  },
+  "9784049724318|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049724318",
+    "store_name": "とらのあな"
+  },
+  "9784049722567|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049722567",
+    "store_name": "とらのあな"
+  },
+  "9784040766898|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784040766898",
+    "store_name": "とらのあな"
+  },
+  "9784049525755|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049525755",
+    "store_name": "とらのあな"
+  },
+  "9784040766409|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784040766409",
+    "store_name": "とらのあな"
+  },
+  "9784045004001|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784045004001",
+    "store_name": "とらのあな"
+  },
+  "9784045002649|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784045002649",
+    "store_name": "とらのあな"
+  },
+  "9784046604705|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046604705",
+    "store_name": "とらのあな"
+  },
+  "9784045002625|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784045002625",
+    "store_name": "とらのあな"
+  },
+  "9784046609298|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046609298",
+    "store_name": "とらのあな"
+  },
+  "9784046609595|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046609595",
+    "store_name": "とらのあな"
+  },
+  "9784046609601|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046609601",
+    "store_name": "とらのあな"
+  },
+  "9784046609281|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046609281",
+    "store_name": "とらのあな"
+  },
+  "9784046608000|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046608000",
+    "store_name": "とらのあな"
+  },
+  "9784046608529|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046608529",
+    "store_name": "とらのあな"
+  },
+  "9784046609632|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046609632",
+    "store_name": "とらのあな"
+  },
+  "9784046609779|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046609779",
+    "store_name": "とらのあな"
+  },
+  "9784046608956|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046608956",
+    "store_name": "とらのあな"
+  },
+  "9784041180778|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784041180778",
+    "store_name": "とらのあな"
+  },
+  "9784041180112|toranoana": {
+    "status": "特典あり",
+    "detail": "【特典】イラストカード(ホロライブ学園 ~Shiny Smily Stories~(特装版・通常版))",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012832013/",
+    "store_name": "とらのあな"
+  },
+  "9784041180129|toranoana": {
+    "status": "特典あり",
+    "detail": "【特典】イラストカード(ホロライブ学園 ~Shiny Smily Stories~(特装版・通常版))",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012832013/",
+    "store_name": "とらのあな"
+  },
+  "9784049525380|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049525380",
+    "store_name": "とらのあな"
+  },
+  "9784046609120|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046609120",
+    "store_name": "とらのあな"
+  },
+  "9784046608017|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784046608017",
+    "store_name": "とらのあな"
+  },
+  "9784049723472|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049723472",
+    "store_name": "とらのあな"
+  },
+  "9784049723694|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049723694",
+    "store_name": "とらのあな"
+  },
+  "9784049723465|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049723465",
+    "store_name": "とらのあな"
+  },
+  "9784049723649|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049723649",
+    "store_name": "とらのあな"
+  },
+  "9784049723663|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784049723663",
+    "store_name": "とらのあな"
+  },
+  "9784253021876|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253021876",
+    "store_name": "とらのあな"
+  },
+  "9784253022040|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022040",
+    "store_name": "とらのあな"
+  },
+  "9784253022019|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022019",
+    "store_name": "とらのあな"
+  },
+  "9784253022224|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022224",
+    "store_name": "とらのあな"
+  },
+  "9784253022286|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022286",
+    "store_name": "とらのあな"
+  },
+  "9784253022217|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022217",
+    "store_name": "とらのあな"
+  },
+  "9784253022231|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022231",
+    "store_name": "とらのあな"
+  },
+  "9784253022194|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022194",
+    "store_name": "とらのあな"
+  },
+  "9784253022316|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022316",
+    "store_name": "とらのあな"
+  },
+  "9784253022385|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022385",
+    "store_name": "とらのあな"
+  },
+  "9784253022347|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022347",
+    "store_name": "とらのあな"
+  },
+  "9784253022354|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022354",
+    "store_name": "とらのあな"
+  },
+  "9784253022323|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022323",
+    "store_name": "とらのあな"
+  },
+  "9784253021746|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253021746",
+    "store_name": "とらのあな"
+  },
+  "9784253022330|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784253022330",
+    "store_name": "とらのあな"
+  },
+  "9784832206885|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784832206885",
+    "store_name": "とらのあな"
+  },
+  "9784301009986|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301009986",
+    "store_name": "とらのあな"
+  },
+  "9784301009962|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301009962",
+    "store_name": "とらのあな"
+  },
+  "9784301010173|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301010173",
+    "store_name": "とらのあな"
+  },
+  "9784301010180|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301010180",
+    "store_name": "とらのあな"
+  },
+  "9784301010166|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301010166",
+    "store_name": "とらのあな"
+  },
+  "9784301010098|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301010098",
+    "store_name": "とらのあな"
+  },
+  "9784301010128|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301010128",
+    "store_name": "とらのあな"
+  },
+  "9784301010326|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784301010326",
+    "store_name": "とらのあな"
+  },
+  "9784592231912|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784592231912",
+    "store_name": "とらのあな"
+  },
+  "9784592226130|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784592226130",
+    "store_name": "とらのあな"
+  },
+  "9784592226116|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784592226116",
+    "store_name": "とらのあな"
+  },
+  "9784592167488|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784592167488",
+    "store_name": "とらのあな"
+  },
+  "9784592167426|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784592167426",
+    "store_name": "とらのあな"
+  },
+  "9784801991514|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784801991514",
+    "store_name": "とらのあな"
+  },
+  "9784801991552|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784801991552",
+    "store_name": "とらのあな"
+  },
+  "9784575425857|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784575425857",
+    "store_name": "とらのあな"
+  },
+  "9784575340297|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784575340297",
+    "store_name": "とらのあな"
+  },
+  "9784575863147|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784575863147",
+    "store_name": "とらのあな"
+  },
+  "9784575425888|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784575425888",
+    "store_name": "とらのあな"
+  },
+  "9784575425932|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784575425932",
+    "store_name": "とらのあな"
+  },
+  "9784575863192|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784575863192",
+    "store_name": "とらのあな"
+  },
+  "9784575425987|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784575425987",
+    "store_name": "とらのあな"
+  },
+  "9784785983673|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784785983673",
+    "store_name": "とらのあな"
+  },
+  "9784785983819|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784785983819",
+    "store_name": "とらのあな"
+  },
+  "9784785983796|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784785983796",
+    "store_name": "とらのあな"
+  },
+  "9784199510083|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784199510083",
+    "store_name": "とらのあな"
+  },
+  "9784825102859|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825102859",
+    "store_name": "とらのあな"
+  },
+  "9784825102873|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825102873",
+    "store_name": "とらのあな"
+  },
+  "9784825102880|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825102880",
+    "store_name": "とらのあな"
+  },
+  "9784825102897|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825102897",
+    "store_name": "とらのあな"
+  },
+  "9784825102958|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825102958",
+    "store_name": "とらのあな"
+  },
+  "9784825102996|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825102996",
+    "store_name": "とらのあな"
+  },
+  "9784825103030|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825103030",
+    "store_name": "とらのあな"
+  },
+  "9784825103122|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825103122",
+    "store_name": "とらのあな"
+  },
+  "9784825103139|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825103139",
+    "store_name": "とらのあな"
+  },
+  "9784825103146|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825103146",
+    "store_name": "とらのあな"
+  },
+  "9784800018649|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784800018649",
+    "store_name": "とらのあな"
+  },
+  "9784800018717|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784800018717",
+    "store_name": "とらのあな"
+  },
+  "9784800018694|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784800018694",
+    "store_name": "とらのあな"
+  },
+  "9784800018687|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784800018687",
+    "store_name": "とらのあな"
+  },
+  "9784868542513|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784868542513",
+    "store_name": "とらのあな"
+  },
+  "9784868542506|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784868542506",
+    "store_name": "とらのあな"
+  },
+  "9784868541646|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784868541646",
+    "store_name": "とらのあな"
+  },
+  "9784868542636|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784868542636",
+    "store_name": "とらのあな"
+  },
+  "9784868541530|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784868541530",
+    "store_name": "とらのあな"
+  },
+  "9784434376764|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784434376764",
+    "store_name": "とらのあな"
+  },
+  "9784434375415|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784434375415",
+    "store_name": "とらのあな"
+  },
+  "9784434378386|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784434378386",
+    "store_name": "とらのあな"
+  },
+  "9784434391248|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784434391248",
+    "store_name": "とらのあな"
+  },
+  "9784434391248|comiczin": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://shop.comiczin.jp/products/list.php",
+    "store_name": "COMIC ZIN"
+  },
+  "9784434391279|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784434391279",
+    "store_name": "とらのあな"
+  },
+  "9784434391279|comiczin": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://shop.comiczin.jp/products/list.php",
+    "store_name": "COMIC ZIN"
+  },
+  "9784824019899|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824019899",
+    "store_name": "とらのあな"
+  },
+  "9784824019981|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824019981",
+    "store_name": "とらのあな"
+  },
+  "9784824019974|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824019974",
+    "store_name": "とらのあな"
+  },
+  "9784824020000|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824020000",
+    "store_name": "とらのあな"
+  },
+  "9784824020222|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824020222",
+    "store_name": "とらのあな"
+  },
+  "9784866579818|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784866579818",
+    "store_name": "とらのあな"
+  },
+  "9784825001206|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825001206",
+    "store_name": "とらのあな"
+  },
+  "9784825001176|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784825001176",
+    "store_name": "とらのあな"
+  },
+  "9784868052562|toranoana": {
+    "status": "特典あり",
+    "detail": "【特典】描き下ろし入り両面イラストカード(新連載を考える漫画家と編集 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012849920/",
+    "store_name": "とらのあな"
+  },
+  "9784824208491|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824208491",
+    "store_name": "とらのあな"
+  },
+  "9784821112555|toranoana": {
+    "status": "特典あり",
+    "detail": "【特典】描き下ろしイラストカード(異世界から帰ってきた勇者は既に擦り切れている。 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012852486/",
+    "store_name": "とらのあな"
+  },
+  "9784107730152|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784107730152",
+    "store_name": "とらのあな"
+  },
+  "9784803024555|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784803024555",
+    "store_name": "とらのあな"
+  },
+  "9784396792565|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784396792565",
+    "store_name": "とらのあな"
+  },
+  "9784821112593|toranoana": {
+    "status": "特典あり",
+    "detail": "【特典】特製イラストカード(息子の元カノが私の部下になりまして 1)",
+    "url": "https://ecs.toranoana.jp/tora/ec/item/200012850074/",
+    "store_name": "とらのあな"
+  },
+  "9784396795078|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784396795078",
+    "store_name": "とらのあな"
+  },
+  "9784815643843|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784815643843",
+    "store_name": "とらのあな"
+  },
+  "9784299082039|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784299082039",
+    "store_name": "とらのあな"
+  },
+  "9784866755458|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784866755458",
+    "store_name": "とらのあな"
+  },
+  "9784866755533|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784866755533",
+    "store_name": "とらのあな"
+  },
+  "9784866755519|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784866755519",
+    "store_name": "とらのあな"
+  },
+  "9784866755489|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784866755489",
+    "store_name": "とらのあな"
+  },
+  "9784866755472|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784866755472",
+    "store_name": "とらのあな"
+  },
+  "9784868052609|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784868052609",
+    "store_name": "とらのあな"
+  },
+  "9784302132072|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784302132072",
+    "store_name": "とらのあな"
+  },
+  "9784537174663|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784537174663",
+    "store_name": "とらのあな"
+  },
+  "9784537174656|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784537174656",
+    "store_name": "とらのあな"
+  },
+  "9784302134069|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784302134069",
+    "store_name": "とらのあな"
+  },
+  "9784074651016|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784074651016",
+    "store_name": "とらのあな"
+  },
+  "9784865183177|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784865183177",
+    "store_name": "とらのあな"
+  },
+  "9784789737500|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784789737500",
+    "store_name": "とらのあな"
+  },
+  "9784824208576|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824208576",
+    "store_name": "とらのあな"
+  },
+  "9784824208606|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824208606",
+    "store_name": "とらのあな"
+  },
+  "9784911602331|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784911602331",
+    "store_name": "とらのあな"
+  },
+  "9784824208552|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824208552",
+    "store_name": "とらのあな"
+  },
+  "9784824208590|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824208590",
+    "store_name": "とらのあな"
+  },
+  "9784824208613|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824208613",
+    "store_name": "とらのあな"
+  },
+  "9784911760093|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784911760093",
+    "store_name": "とらのあな"
+  },
+  "9784824208583|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784824208583",
+    "store_name": "とらのあな"
+  },
+  "9784892194801|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784892194801",
+    "store_name": "とらのあな"
+  },
+  "9784845873401|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784845873401",
+    "store_name": "とらのあな"
+  },
+  "9784845872985|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784845872985",
+    "store_name": "とらのあな"
+  },
+  "9784537174717|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784537174717",
+    "store_name": "とらのあな"
+  },
+  "9784434389030|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784434389030",
+    "store_name": "とらのあな"
+  },
+  "9784434389054|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784434389054",
+    "store_name": "とらのあな"
+  },
+  "9784845873074|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784845873074",
+    "store_name": "とらのあな"
+  },
+  "9784823612015|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784823612015",
+    "store_name": "とらのあな"
+  },
+  "9784868052616|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784868052616",
+    "store_name": "とらのあな"
+  },
+  "9784911351277|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784911351277",
+    "store_name": "とらのあな"
+  },
+  "9784537174670|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784537174670",
+    "store_name": "とらのあな"
+  },
+  "9784845872947|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784845872947",
+    "store_name": "とらのあな"
+  },
+  "9784911351246|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784911351246",
+    "store_name": "とらのあな"
+  },
+  "9784537174687|toranoana": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://ecs.toranoana.jp/tora/ec/app/catalog/list?searchWord=9784537174687",
+    "store_name": "とらのあな"
   }
 }
