@@ -75252,9 +75252,9 @@
     "store_name": "COMIC ZIN"
   },
   "9784088853093|comiczin": {
-    "status": "特典なし",
-    "detail": "特典一覧に該当タイトルはありません。",
-    "url": "https://shop.comiczin.jp/products/list.php",
+    "status": "特典あり",
+    "detail": "【予約】エヴァンジェリン.. 朝倉亮介 集英社 B6判 2027/01/04",
+    "url": "https://shop.comiczin.jp/products/detail.php?product_id=10044427",
     "store_name": "COMIC ZIN"
   },
   "9784088853307|comiczin": {
@@ -77908,5 +77908,11 @@
     "detail": "特典一覧に該当タイトルはありません。",
     "url": "https://shop.comiczin.jp/products/list.php",
     "store_name": "COMIC ZIN"
+  },
+  "9784396795078|comirano": {
+    "status": "特典あり",
+    "detail": "特典:A6ペーパー",
+    "url": "https://comirano.info/%e9%ad%94%e6%97%8f%e3%81%a8%e3%80%81%e3%81%be%e3%81%9a%e3%81%af%e3%81%8a%e8%a6%8b%e5%90%88%e3%81%84%e3%81%8b%e3%82%89%e3%80%82%ef%bc%881%ef%bc%89/",
+    "store_name": "こみらの！"
   }
 }
