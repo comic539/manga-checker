@@ -77113,13 +77113,13 @@
   },
   "9784041180112|toranoana": {
     "status": "特典あり",
-    "detail": "【特典】イラストカード(ホロライブ学園 ~Shiny Smily Stories~(特装版・通常版))",
+    "detail": "【特典】描き下ろしイラストカード(ホロライブ学園 ~Shiny Smily Stories~(特装版・通常版))",
     "url": "https://ecs.toranoana.jp/tora/ec/item/200012832013/",
     "store_name": "とらのあな"
   },
   "9784041180129|toranoana": {
     "status": "特典あり",
-    "detail": "【特典】イラストカード(ホロライブ学園 ~Shiny Smily Stories~(特装版・通常版))",
+    "detail": "【特典】描き下ろしイラストカード(ホロライブ学園 ~Shiny Smily Stories~(特装版・通常版))",
     "url": "https://ecs.toranoana.jp/tora/ec/item/200012832013/",
     "store_name": "とらのあな"
   },
@@ -78990,6 +78990,30 @@
     "store_name": "COMIC ZIN"
   },
   "9784434393594|comiczin": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://shop.comiczin.jp/products/list.php",
+    "store_name": "COMIC ZIN"
+  },
+  "9784434379901|comiczin": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://shop.comiczin.jp/products/list.php",
+    "store_name": "COMIC ZIN"
+  },
+  "9784434376702|comiczin": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://shop.comiczin.jp/products/list.php",
+    "store_name": "COMIC ZIN"
+  },
+  "9784892194832|comiczin": {
+    "status": "特典なし",
+    "detail": "特典一覧に該当タイトルはありません。",
+    "url": "https://shop.comiczin.jp/products/list.php",
+    "store_name": "COMIC ZIN"
+  },
+  "9784813767459|comiczin": {
     "status": "特典なし",
     "detail": "特典一覧に該当タイトルはありません。",
     "url": "https://shop.comiczin.jp/products/list.php",
